@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vianney Mutebi | Semester One Projects</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: white;
+        }
+
+        header {
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 40px;
+        }
+
+        header h1 {
+            font-size: 32px;
+        }
+
+        nav {
+            background-color: #222;
+            padding: 17px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: orange;
+        }
+
+        .intro {
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        .intro h2 {
+            color: #003366;
+            font-size: 30px;
+        }
+
+        .intro p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        button {
+            background-color: #003366;
+            color: white;
+            padding: 14px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: orange;
+        }
+
+        .projects {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .project-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .project-card {
+            background-color: #f2f2f2;
+            width: 250px;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px #ccc;
+        }
+
+        .project-card h3 {
+            color: #003366;
+        }
+
+        .project-card a {
+            display: inline-block;
+            background-color: #003366;
+            color: white;
+            padding: 10px 18px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .project-card a:hover {
+            background-color: orange;
+        }
+
+        footer {
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>VIANNEY MUTEBI PROJECT</h1>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#projects">My Projects</a>
+    <a href="#about">About</a>
+</nav>
+
+<section class="intro" id="home">
+
+    <h2>Introduction</h2>
+
+    <p>Welcome to my Semester One Coursework Projects.</p>
+
+    <p>My goal is to develop good and high-speed websites.</p>
+
+    <button onclick="document.getElementById('projects').scrollIntoView()">
+        Get Started
+    </button>
+
+</section>
+
+<section class="projects" id="projects">
+
+    <h2>MY FIVE PROJECTS</h2>
+
+    <p>Explore my academic and practical web development projects.</p>
+
+    <div class="project-container">
+
+        <div class="project-card">
+            <h3>1. My CV</h3>
+            <p>View my Curriculum Vitae and personal information.</p>
+            <a href="my%20cv.html">Open CV</a>
+        </div>
+
+        <div class="project-card">
+            <h3>2. Calculator</h3>
+            <p>Explore my calculator application.</p>
+            <a href="Calc/Vian.html">Open Calculator</a>
+        </div>
+
+        <div class="project-card">
+            <h3>3. LMS</h3>
+            <p>Explore my Learning Management System project.</p>
+            <a href="LMS/">Open LMS</a>
+        </div>
+
+        <div class="project-card">
+            <h3>4. Tabular Work</h3>
+            <p>View my HTML table practical work.</p>
+            <a href="tabular%20work/">Open Tables</a>
+        </div>
+
+        <div class="project-card">
+            <h3>5. Student Registration</h3>
+            <p>Explore my student registration form.</p>
+            <a href="student%20register%20form.html">Open Form</a>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="intro" id="about">
+
+    <h2>About My Work</h2>
+
+    <p>
+        This website presents my Semester One coursework
+        and practical projects in web development.
+    </p>
+
+</section>
+
+<footer>
+
+    <p>&copy; 2026 Vianney Mutebi. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
